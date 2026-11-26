@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+soc_report.md
+soc_report.html
+soc_report.json
